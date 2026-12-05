@@ -17,8 +17,7 @@ Estudante de **Tecnologia em Segurança da Informação** (UNINOVE), com base ac
 ### 📂 Projetos Práticos em Destaque
 - 🔒 **[Hardening e Auditoria Linux](https://github.com/luizcaio/linux-security-hardening)** *(Concluído)* – Endurecimento de sistema Ubuntu 26.04 LTS com UFW, Fail2Ban e SSH seguro, alcançando Hardening Index 68 (0 warnings) na auditoria via Lynis.
 - 🌐 **[Análise de Tráfego e Detecção com Wireshark](#)** *(Em breve)* — Captura de pacotes, identificação de varreduras de portas e análise de protocolos inseguros.
-- 📊 **[Analisador de Logs de Autenticação (SOC)](#)** *(Em breve)* — Script em Python/Bash para detecção de ataques de força bruta em logs Linux.
-
+- 📊 **[Analisador de Logs de Autenticação (SOC)](https://github.com/luizcaio/soc-auth-log-analyzer)** *(Em andamento)* – Script em Python/Bash para detecção de ataques de força bruta em logs Linux.
 ---
 
 📫 **Conecte-se comigo:** [LinkedIn](https://www.linkedin.com/in/luiz-caio-68473b124)
